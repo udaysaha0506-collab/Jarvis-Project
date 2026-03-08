@@ -55,8 +55,8 @@ Jarvis/
 └── .venv/             # Virtual environment (not pushed to GitHub)
 Installation
 1. Clone the Repository
-git clone https://github.com/yourusername/jarvis-voice-assistant.git
-cd jarvis-voice-assistant
+git clone https://github.com/udaysaha0506-collab/Jarvis-Project.git
+cd jarvis-Project
 2. Create a Virtual Environment
 python -m venv .venv
 3. Activate the Virtual Environment
